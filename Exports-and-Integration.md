@@ -1,5 +1,7 @@
 # Exports and Integration
 
+> **December 7, 2026 update:** The optional UCKK candidate index is additive to the existing Kolor export; studio review is not UCKK acceptance. See [Creative Asset Candidates](Creative-Asset-Candidates). Dated evidence below retains its original scope.
+
 Kolor Studio prepares export assets for the historical Ekole / Kontexte catalog while preserving full-resolution project sources. Exports are made on demand using the button in the desktop UI or `py Kolor_Studio_CLI.py exporter`.
 
 ## Output locations

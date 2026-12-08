@@ -8,3 +8,8 @@
 - [Exports and Integration](Exports-and-Integration.md)
 - [Command-Line Reference](Command-Line-Reference.md)
 - [Troubleshooting](Troubleshooting.md)
+
+**December 2026 updates**
+
+- [Creative Asset Candidates](Creative-Asset-Candidates)
+- [Architecture multilingue cible](Architecture-multilingue-cible)

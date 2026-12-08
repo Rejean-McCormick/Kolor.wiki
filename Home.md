@@ -1,5 +1,10 @@
 # Kolor Studio — Wiki
 
+> **December 7, 2026 snapshot update.** The optional UCKK candidate index is additive to the existing Kolor export; studio review is not UCKK acceptance.
+
+- [Creative Asset Candidates](Creative-Asset-Candidates)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
 Kolor Studio is a desktop tool for producing and managing **38 character roles** for Kolor and the Ekole / Kontexte legacy catalog. Each character is shown four times on a single square sheet; skin tone and clothing/accessory colors can be changed independently while black outlines remain black.
 
 **UI languages:** French and English (select in the top-right corner). **Documentation language:** English.
@@ -31,4 +36,4 @@ Kolor Studio is a desktop tool for producing and managing **38 character roles**
 - `projet/preferences.json`: chosen UI language.
 - `projet/exports/`: outputs for other apps.
 
-Return to [README](../README.md).
+Return to repository `README.md`.

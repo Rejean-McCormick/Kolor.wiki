@@ -1,5 +1,30 @@
 # Palettes and Skin Tones
 
+## Color and export pipeline
+
+A role has an original 2 × 2 pose sheet and four source poses; selections and colors are local state, not mutations of those source images. Skin is independent of the five clothing/accessory channels. Technical masks retain black outlines and white background; recoloring applies to previews and exports. Source resolution and the legacy 512 × 512 compatibility projection serve different consumers.
+
+| Output | Purpose |
+|---|---|
+| `projet/exports/images/roles_natifs/` | Recolored selected pose at source resolution |
+| `projet/exports/images/roles/` | Legacy compatible pose |
+| `projet/exports/images/roles_techniques/` | Technical-color reference |
+| `projet/exports/planches_ekole/` | Reassembled legacy sheets |
+| `projet/exports/manifest.json` | Role paths, colors and review state |
+| `projet/exports/creative-candidates.json` | Optional UCKK proposals with PNG hashes and unverified rights |
+
+Local review is not UCKK acceptance. The optional generation provider is not required for existing-image import. See [Creative Asset Candidates](Creative-Asset-Candidates).
+
+### Snapshot code landmarks (static review)
+
+- `kolor_palette.py` — `validate_overrides`, `load_palettes`, `get_style_colors`, `style_info`
+- `kolor_studio_core.py` — `roles`, `prompt_role`, `slug_file`, `atomic_save_image`
+- `Kolor_Studio_CLI.py` — `main`
+- `tests/test_palettes.py` — `PaletteTests`
+- `tests/test_creative_candidates.py` — `CreativeCandidateTests`
+
+Owner documentation: `README.md`, `CHANGELOG.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 Kolor Studio ships with **13 palettes** (12 multicolor presets plus the technical default) and **12 skin tones** (11 natural tones plus technical yellow). These are independent selections. The 38 roles have varied default combinations, but a saved user choice always takes precedence.
 
 ## Independent color channels

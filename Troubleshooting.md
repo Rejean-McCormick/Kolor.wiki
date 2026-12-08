@@ -1,5 +1,9 @@
 # Troubleshooting
 
+## Snapshot verification — 2026-12-08
+
+`PYTHONPATH=src python -m pytest -q` passed **26 tests** in an isolated Linux copy. This includes the supplied core, palette, varied-color, i18n and creative-candidate suites; it is not end-to-end validation of the external consumers or production assets.
+
 ## The app does not open
 
 Make sure Python 3 and Pillow are installed. Try running `py Kolor_Studio.pyw` from a command prompt in the `Kolor_Studio` directory to see diagnostic output. Use `py -m pip install -r requirements.txt` if Pillow is missing.
