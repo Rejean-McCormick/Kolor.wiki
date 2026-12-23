@@ -1,5 +1,11 @@
 # Kolor Studio — Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The source now exports a pedagogical palette candidate in addition to the existing production and UCKK candidate paths.
+>
+> **Version/scope: ** Kolor Studio (bilingual desktop tool; no new package version asserted). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** The optional UCKK candidate index is additive to the existing Kolor export; studio review is not UCKK acceptance.
 
 - [Creative Asset Candidates](Creative-Asset-Candidates)

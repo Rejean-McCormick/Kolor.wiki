@@ -1,5 +1,9 @@
 # Command-Line Reference
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The exported information is a palette and an explicit justification (nonempty, at most 1,000 characters); the CLI creates a new JSON file rather than overwriting an existing file. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Run commands from the extracted `Kolor_Studio` directory. The CLI's command names remain in French for backward compatibility, even when the desktop UI is set to English.
 
 ```powershell
